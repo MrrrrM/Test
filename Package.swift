@@ -8,16 +8,21 @@ let package = Package(
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
-            name: "Test",
-            targets: ["Test"]
+            name: "DebugToolKit",
+            targets: ["DebugToolKit"]
         ),
     ],
     targets: [
+        .binaryTarget(
+            name: "DebugToolKit",
+            url: "https://github.com/your-username/DebugToolKit/releases/download/1.0.0/DebugToolKit.xcframework.zip",
+            checksum: "67af9beec1a24ad9a8f1e43ee2b1e79305a57f4db2e63198d516354981739f27"
+        )
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
-        .target(
-            name: "Test"
-        ),
+//        .target(
+//            name: "Test"
+//        ),
 
     ]
 )
